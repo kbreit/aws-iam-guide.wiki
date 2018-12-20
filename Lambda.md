@@ -5,7 +5,7 @@ Required:
 * logs:CreateLogGroup
 * logs:CreateLogStream
 * logs:PutLogEvents
-
+```
 {
     "Version": "2012-10-17",
         {
@@ -21,3 +21,4 @@ Required:
         }
     ]
 }
+```
