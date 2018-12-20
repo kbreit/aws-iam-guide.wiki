@@ -15,9 +15,7 @@ Required:
                 "logs:CreateLogStream",
                 "logs:PutLogEvents"
             ],
-            "Resource": [
-                *
-            ]
+            "Resource": "*"
         }
     ]
 }
