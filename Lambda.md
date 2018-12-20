@@ -1,6 +1,7 @@
 Lambda can integrate with the following services with policies.
 
 ### CloudWatch
+#### Add logs to CloudWatch
 Required:
 * logs:CreateLogGroup
 * logs:CreateLogStream
